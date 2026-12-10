@@ -54,9 +54,10 @@
   const player = document.getElementById('reel-player');
   const frame = player.querySelector('iframe');
   const close = document.getElementById('close-reel');
+  const reelLink = document.getElementById('open-reel');
 
   play.addEventListener('click', () => {
-    frame.src = frame.dataset.src;
+    frame.src = reelLink.href;
     player.hidden = false;
     poster.hidden = true;
     close.hidden = false;
@@ -73,7 +74,6 @@
 
   const copy = document.getElementById('copy-reel');
   const status = document.getElementById('copy-status');
-  const reelLink = document.getElementById('open-reel');
   let timer;
 
   copy.addEventListener('click', async () => {
